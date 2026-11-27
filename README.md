@@ -1,4 +1,4 @@
-# California House Price Prediction API
+# House Price Prediction API
 
 A FastAPI application that predicts California house values with a trained
 `RandomForestRegressor` and the California Housing dataset.
